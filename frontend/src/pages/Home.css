@@ -1,0 +1,101 @@
+/* General Layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 100px;
+  background: white;
+  color: rgb(36, 33, 33);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h1 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: rgb(36, 33, 33);
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+.sidebar a:hover {
+  color: rgba(16, 55, 2, 0.358);
+}
+
+/* Main Content */
+.content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  background:rgb(19, 14, 14);
+  color:#f0e6e6
+}
+
+.section {
+  margin-bottom: 80px;
+}
+
+.section h2 {
+  font-size: 2.5rem;
+  color: #f2f0f0;
+  margin-bottom: 20px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Item Grid */
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  background-color: rgba(16, 55, 2, 0.358);
+  gap: 20px;
+}
+
+/* No Results Message */
+p {
+  color: #888;
+  font-size: 1.2rem;
+}
+
+/* Item Card Styling (Make Sure ItemCard Component Supports This) */
+.item-card {
+  background-color: rgba(114, 111, 110, 0.358);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+.item-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Smooth Scrolling for Sidebar Navigation */
+html {
+  scroll-behavior: smooth;
+}

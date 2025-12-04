@@ -1,0 +1,84 @@
+/* frontend/src/pages/HistoryPage.css */
+
+.history-page-container {
+    max-width: 800px; /* Adjust as needed */
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif; /* Or your preferred font */
+}
+
+.history-page-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333; /* Darker heading color */
+}
+
+.history-item-list {
+    list-style: none;
+    padding: 0;
+}
+
+.history-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    padding: 15px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.history-item h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #555; /* Slightly lighter heading for items */
+}
+
+.history-item p {
+    margin: 5px 0;
+    color: #777; /* Gray paragraph text */
+}
+
+.history-item img {
+    float: right; /* Float image to the right */
+    margin-left: 15px;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+/* Clearfix to prevent content from wrapping under floated image */
+.history-item::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.error-message {
+    color: #d9534f; /* Bootstrap danger color, or your error color */
+    background-color: #f2dede;
+    border: 1px solid #ebccd1;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* Responsive adjustments (optional) */
+@media (max-width: 600px) {
+    .history-page-container {
+        padding: 15px;
+        margin: 10px auto;
+    }
+    .history-item {
+        padding: 10px;
+    }
+    .history-item img {
+        float: none; /* Don't float image on smaller screens */
+        margin-left: 0;
+        margin-bottom: 10px;
+        display: block; /* Make image a block to take full width if needed */
+        max-width: 100%; /* Ensure image is responsive */
+        height: auto; /* Maintain aspect ratio */
+    }
+}

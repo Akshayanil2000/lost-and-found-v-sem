@@ -1,0 +1,180 @@
+/* Header Styling */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(16, 55, 2, 0.358);
+  color: #333;
+  padding: 12px 0;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/* Header Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logo Section */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.nav-container {
+  display: flex;
+  justify-content: center; /* Center nav-links horizontally */
+  flex-grow: 1; /* Take remaining space */
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007bff;
+  text-decoration: none;
+  
+}
+
+.logo a {
+  text-decoration: none;
+  color: #007bff;
+  transition: color 0.3s ease-in-out;
+}
+
+.logo a:hover {
+  color: #0056b3;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 45px;
+  color:#007bff;
+  
+}
+
+.nav-links a {
+  text-decoration: none;
+  color:#007bff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+/* Search Bar */
+.search-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.search-bar {
+  width: 250px;
+  padding: 8px 12px;
+  border: 2px solid #ddd;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.search-bar:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Profile Section */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-container {
+  position: relative;
+}
+
+.profile-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #007bff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+  width: 160px;
+  padding: 8px 0;
+}
+
+.dropdown-username {
+  padding: 10px 14px;
+  font-weight: bold;
+  border-bottom: 1px solid #eee;
+}
+
+.profile-dropdown a,
+.profile-dropdown button {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #333;
+  text-align: left;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.profile-dropdown a:hover,
+.profile-dropdown button:hover {
+  background: #f5f5f5;
+}
+
+.profile-dropdown button {
+  color: #d9534f;
+  border-top: 1px solid #eee;
+}
+
+/* Login Button */
+.login-btn {
+  padding: 7px 14px;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  border-radius: 20px;
+  transition: background 0.3s ease-in-out;
+}
+
+.login-btn:hover {
+  background: #0056b3;
+}
